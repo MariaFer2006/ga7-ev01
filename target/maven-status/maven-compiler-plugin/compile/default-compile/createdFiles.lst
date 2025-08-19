@@ -1,0 +1,4 @@
+com\miempresa\proyecto\dao\UsuarioDAO.class
+com\miempresa\proyecto\App.class
+com\miempresa\proyecto\modelo\Usuario.class
+com\miempresa\proyecto\util\ConexionBD.class
